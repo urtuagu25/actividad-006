@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f4f4f9;
+}
+
+header {
+    background-color: #1a1a2e;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    color: #e94560;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+footer {
+    background-color: #161625;
+    color: #888;
+    text-align: center;
+    padding: 10px;
+    margin-top: auto;
+}
+
+.servicios-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Resalta el servicio si "destacado" es true en el if */
+.card.destacado {
+    border: 2px solid #e94560;
+    background-color: #fff5f6;
+}
+
+.logs {
+    background: #222;
+    color: #0f0;
+    padding: 15px;
+    font-family: monospace;
+    border-radius: 4px;
+    list-style: none;
+}
+
+.separador {
+    color: #888;
+    display: flex;
+    align-items: center;
+}
